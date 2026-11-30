@@ -1,0 +1,19 @@
+[Unit]
+Description=Streamripper Web Interface
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/opt/streamripper-web
+Environment=STREAMRIPPER_HOST=0.0.0.0
+Environment=STREAMRIPPER_PORT=8088
+ExecStart=/opt/streamripper-web/venv/bin/python /opt/streamripper-web/app.py
+Restart=on-failure
+RestartSec=5
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target
