@@ -1,6 +1,6 @@
 # Streamripper Web pro Raspberry Pi
 
-Lehké webové ovládání Streamripperu. Výchozí port je TCP 8088.
+Lehké webové ovládání Streamripperu. Výchozí port je TCP 8099.
 
 ## Co aplikace umí
 - upravit URL streamu, cílový adresář, název MP3 a User-Agent;
